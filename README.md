@@ -1,4 +1,4 @@
-Técnico em Desenvolvimento de Sistemas pela UFCI (CEFET-MG), em Timóteo, MG. Tenho afinidade com o desenvolvimento de apps mobile e APIs, e pretendo cursar Engenharia ou Ciência da Computação a partir de 2028.
+Técnico em Desenvolvimento de Sistemas pela UFCI (CEFET-MG), em Timóteo, MG. Tenho afinidade com o desenvolvimento de apps mobile e APIs, e pretendo cursar Ciência da Computação a partir de 2028.
 
 ## 🚀 Tecnologias & Ferramentas
 
